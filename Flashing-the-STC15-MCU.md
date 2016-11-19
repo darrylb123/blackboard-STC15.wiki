@@ -1,6 +1,7 @@
 ## Compiling the firmware and uploading to the STC15
 
-### Compilation
+### Checkout the git-Repository and enter the subdirectory blackboard-STC15 and compile the firmware
+    cd blackboard-STC15
     make
 
 ### Flashing
